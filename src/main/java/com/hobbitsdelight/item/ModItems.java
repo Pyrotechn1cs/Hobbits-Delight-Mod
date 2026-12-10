@@ -29,7 +29,16 @@ public class ModItems {
                     .food(new Food.Builder()
                             .nutrition(6)
                             .saturationMod(0.7f)
-                            .build())));    
+                            .build())));
+      
+      public static final RegistryObject<Item> WEATHERTOP_SPECIAL = ITEMS.register("weathertop_special",
+            () -> new Item(new Item.Properties()
+                    .tab(ItemGroup.TAB_FOOD)
+                    .food(new Food.Builder()
+                            .nutrition(8)
+                            .saturationMod(0.8f)
+                            .build())));
+
       public static void register(IEventBus eventBus) {
             ITEMS.register(eventBus);
       }
