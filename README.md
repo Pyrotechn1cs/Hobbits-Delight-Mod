@@ -1,4 +1,4 @@
-Pyrotechn1cs. and Pyrotechn1cs means..... me
+'Pyrotechn1cs. and Pyrotechn1cs means..... me' <- some stupid goober who doesnt know how to mod
 
 though the idea was acquired from Wērunos on the official LOTRExtended Development Discord server.
 
