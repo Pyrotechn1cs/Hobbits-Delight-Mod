@@ -4,18 +4,18 @@
     {
       "tag": "hobbitsdelight:raw_meats"
     },
-        {
+    {
       "tag": "hobbitsdelight:raw_meats"
     },
-        {
+    {
       "tag": "hobbitsdelight:raw_meats"
     },
-        {
+    {
       "tag": "hobbitsdelight:raw_meats"
     }
   ],
   "result": {
     "item": "hobbitsdelight:sausage",
-      "count": 4
+    "count": 4
   }
 }

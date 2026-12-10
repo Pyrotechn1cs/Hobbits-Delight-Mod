@@ -14,6 +14,6 @@ import com.github.maximuslotro.lotrrextended.common.entity.special.ExtendedChair
 @Mixin(HackyChairDatabase.class)
 public abstract class HackyChairDatabaseMixin {
 
-	@Accessor(value = "chairs", remap = false)
-	public abstract Map<ResourceLocation, Map<BlockPos, ExtendedChairEntity>> getChairs();
+    @Accessor(value = "chairs", remap = false)
+    public abstract Map<ResourceLocation, Map<BlockPos, ExtendedChairEntity>> getChairs();
 }
