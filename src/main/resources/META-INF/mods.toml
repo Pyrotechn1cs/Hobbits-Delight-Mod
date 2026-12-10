@@ -1,0 +1,56 @@
+modLoader="javafml" #mandatory
+loaderVersion="[36,)" 
+# The license for you mod. This is mandatory metadata and allows for easier comprehension of your redistributive properties.
+# Review your options at https://choosealicense.com/. All rights reserved is the default copyright stance, and is thus the default here.
+license="CC0-1.0"
+
+[[mods]]
+modId="hobbitsdelight"
+version="${version}"
+displayName="Hobbits' Delight"
+#displayURL="https://change.me.to.your.mods.homepage.example.invalid/" #optional
+
+# A file name (in the root of the mod JAR) containing a logo for display
+#logoFile="examplemod_logo.png" #optional
+
+credits='''
+See the ReadMe file for more info
+'''
+
+authors="Pyrotechn1cs"
+
+# The description text for the mod (multi line!) (#mandatory)
+description='''
+A compatibility mod that seeks to add and blend the Farmer's Delight mod and The Lord of the Rings Renewed: Extended mod
+'''
+
+[[dependencies.hobbitsdelight]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.hobbitsdelight]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.hobbitsdelight]]
+    modId="lotr"
+    mandatory=true
+    versionRange="Renewed-5.5"
+    ordering="BEFORE"
+    side="BOTH"
+[[dependencies.hobbitsdelight]]
+    modId="lotrextended"
+    mandatory=true
+    versionRange="[1.7.4,1.10.3)"
+    ordering="BEFORE"
+    side="BOTH"
+[[dependencies.hobbitsdelight]]
+    modId="farmersdelight"
+    mandatory=true
+    versionRange="[0,)"
+    ordering="BEFORE"
+    side="BOTH"

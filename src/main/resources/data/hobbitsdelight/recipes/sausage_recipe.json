@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "hobbitsdelight:raw_meats"
+    },
+        {
+      "tag": "hobbitsdelight:raw_meats"
+    },
+        {
+      "tag": "hobbitsdelight:raw_meats"
+    },
+        {
+      "tag": "hobbitsdelight:raw_meats"
+    }
+  ],
+  "result": {
+    "item": "hobbitsdelight:sausage",
+      "count": 4
+  }
+}

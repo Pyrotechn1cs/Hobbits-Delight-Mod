@@ -1,0 +1,9 @@
+{
+      "type": "minecraft:smoking",
+      "ingredient": {
+            "item": "hobbitsdelight:sausage"
+      },
+      "result": "hobbitsdelight:cooked_sausage",
+      "experience": 0.45,
+      "cookingtime": 75
+}

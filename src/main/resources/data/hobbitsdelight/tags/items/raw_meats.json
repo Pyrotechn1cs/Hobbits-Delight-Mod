@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:porkchop",
+    "minecraft:beef",
+    "minecraft:chicken",
+    "minecraft:mutton",
+    "minecraft:rabbit",
+    "minecraft:cod",
+    "minecraft:salmon",
+    "lotr:suspicious_meat",
+    "lotr:man_flesh",
+    "lotr:raw_duck",
+    "farmersdelight:bacon",
+    "farmersdelight:chicken_cuts",
+    "farmersdelight:mutton_chops",
+    "farmersdelight:ham",
+    "farmersdelight:salmon_slice",
+    "farmersdelight:cod_slice",
+    "farmersdelight:minced_beef"
+  ]
+}
