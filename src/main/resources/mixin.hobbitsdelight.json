@@ -5,9 +5,7 @@
   "refmap": "mixin.hobbitsdelight.refmap.json",
   "minVersion": "0.8",
   "compatibilityLevel": "JAVA_8",
-  "mixins": [
-    "HackyChairDatabaseMixin"
-  ],
+  "mixins": ["HackyChairDatabaseMixin"],
   "client": [],
   "injectors": {
     "defaultRequire": 1
