@@ -8,10 +8,10 @@
       "item": "farmersdelight:tomato"
     },
     {
-      "item": "hobbitsdelight.sausage"
+      "item": "hobbitsdelight:sausage"
     },
     {
-      "item": "hobbitsdelight.sausage"
+      "item": "hobbitsdelight:sausage"
     },
     {
       "item": "farmersdelight:bacon"
@@ -23,6 +23,6 @@
   "container": {
     "item": "minecraft:bowl"
   },
-  "experience": 0.35,
-  "cookingtime": 200
+  "experience": 0.5,
+  "cookingtime": 400
 }

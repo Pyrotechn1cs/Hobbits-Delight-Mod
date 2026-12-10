@@ -90,7 +90,7 @@ dependencies {
     // Renewed 5.5
     implementation fg.deobf("curse.maven:the-lord-of-the-rings-mod-renewed-406893:3661524")
     // Renewed Extended 1.7.4
-    implementation fg.deobf("curse.maven:lotr-renewed-extended-954566:6603102")
+    implementation fg.deobf("curse.maven:lotr-renewed-extended-954566:8606817")
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
     implementation fg.deobf("curse.maven:farmers-delight-398521:3765350")
 
