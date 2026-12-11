@@ -98,6 +98,7 @@ dependencies {
     implementation fg.deobf("curse.maven:just-enough-items-238222:8526964")
     implementation fg.deobf("curse.maven:configured-457570:4462830")
     implementation fg.deobf("curse.maven:apple-skin-248787:4770812")
+    //implementation fg.deobf("curse.maven.jei-lotr-3779945:380404")
 
 }
 

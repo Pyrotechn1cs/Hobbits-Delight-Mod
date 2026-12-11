@@ -45,7 +45,7 @@ A compatibility mod that seeks to add and blend the Farmer's Delight mod and The
 [[dependencies.hobbitsdelight]]
     modId="lotrextended"
     mandatory=true
-    versionRange="[1.10.3,1.10.3)"
+    versionRange="[1.10.3]"
     ordering="BEFORE"
     side="BOTH"
 [[dependencies.hobbitsdelight]]
