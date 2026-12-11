@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "lotrextended:taurethrim_dagger",
+    "lotrextended:angmar_dagger",
+    "lotrextended:bone_dagger",
+    "lotrextended:dol_guldur_dagger",
+    "lotrextended:gundabad_uruk_dagger",
+    "lotrextended:ancient_dagger",
+    "lotr:iron_dagger",
+    "lotr:wooden_dagger",
+    "lotr:stone_dagger",
+    "lotr:bronze_dagger",
+    "lotr:mithril_dagger",
+    "lotr:gondorian_dagger",
+    "lotr:rohirric_dagger",
+    "lotr:mordor_dagger",
+    "lotr:dwarven_dagger",
+    "lotr:lindon_dagger",
+    "lotr:rivendell_dagger",
+    "lotr:galadrim_dagger",
+    "lotr:wood_elven_dagger",
+    "lotr:haradric_dagger",
+    "lotr:umbar_dagger",
+    "lotr:uruk_dagger",
+    "lotr:blue_dwarven_dagger",
+    "lotr:dale_dagger",
+    "lotr:dorwinion_elven_dagger",
+    "lotr:dol_amroth_dagger",
+    "lotr:arnor_dagger"
+  ]
+}
